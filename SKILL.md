@@ -2,17 +2,19 @@
 name: software-demo-video
 description: >-
   Build polished, animated software product demo videos in code with Remotion
-  (React-based programmatic video that renders to MP4). Use this whenever the
-  user wants a product demo, feature walkthrough, launch or teaser video, an
-  animated explainer, a "show how this works" clip, or a release highlight reel —
-  especially for developer tools, SaaS features, APIs, AI/LLM products, or
-  command-line tools. It covers scaffolding the project, a reusable
-  animation-primitive toolkit (typewriters, simulated cursors, node graphs,
-  request/response flows, dashboards, data-table transforms), pacing discipline,
-  honest use of real product data, and verifying the render headlessly by
-  sampling frames (no browser). Reach for this even if the user only says "make
-  a demo video", "animate this feature", "turn this into a video", or "I need
-  something for the launch" without naming Remotion.
+  (React-based programmatic video rendered to an MP4). Use whenever someone wants
+  to make, build, or create a video that shows software working: a product demo,
+  feature walkthrough, launch or teaser, animated explainer, "show how this
+  works" video, or a highlight reel of several features — for dev tools, SaaS
+  features, APIs, CLIs, MCP servers, or AI/agent products. Catch loose phrasings
+  too: "make a demo video", "animate this feature", "turn this into a video",
+  even when Remotion isn't named. It scaffolds the project, supplies an animation
+  toolkit (typewriters, cursors, node graphs, request/response flows, data
+  transforms), enforces pacing and honest real-data use, and verifies renders by
+  sampling frames. Do NOT use for slide decks, static graphics or banners, 3D
+  renders, screen recording, trimming or captioning existing footage,
+  transcription, or video analytics — it makes animated video from code, not
+  edits or recordings.
 ---
 
 # Software Demo Video

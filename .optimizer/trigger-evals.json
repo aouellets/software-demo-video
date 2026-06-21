@@ -1,0 +1,22 @@
+[
+  {"query": "we're launching our new CLI tool next week and I want a slick ~40 second animated video showing off the main commands, something that renders to an mp4 I can post", "should_trigger": true},
+  {"query": "turn our REST API into a short explainer clip — like show a request packet going out to the server and the JSON response coming back, animated", "should_trigger": true},
+  {"query": "i need a product demo for our seed deck. it's a dev tool, has to look really polished and animated, walk through the 5 core features one by one", "should_trigger": true},
+  {"query": "make a launch teaser for the new analytics dashboard feature, dark theme, animated, around 30 seconds", "should_trigger": true},
+  {"query": "can you build something that visually walks through how our multi-agent orchestration works? show the coordinator handing tasks out to worker agents and results coming back", "should_trigger": true},
+  {"query": "we shipped an MCP server and I want a little animated clip for the README showing Claude calling one of its tools and getting a result", "should_trigger": true},
+  {"query": "create a highlight reel of everything that shipped this quarter — 6 features, each one animated to actually show what it does instead of just bullet points", "should_trigger": true},
+  {"query": "I'm giving a conf talk and want to animate how our retry and fallback logic behaves when a database call times out — the failure and then the recovery", "should_trigger": true},
+  {"query": "make something visual for twitter showing off our new prompt builder: a vague one-line request turning into a fully structured prompt", "should_trigger": true},
+  {"query": "turn this feature into a video", "should_trigger": true},
+  {"query": "edit this mp4 for me — trim the first 10 seconds off the front and drop in some background music", "should_trigger": false},
+  {"query": "record a screencast of me clicking through the app and burn in some captions afterward", "should_trigger": false},
+  {"query": "design a static hero banner image for our product launch announcement on LinkedIn", "should_trigger": false},
+  {"query": "write the script and voiceover narration copy for our two-minute product demo video", "should_trigger": false},
+  {"query": "the youtube upload of our finished demo video keeps getting rejected with a codec error, can you figure out the right ffmpeg export settings", "should_trigger": false},
+  {"query": "build an animated loading spinner component in React for our app's data-fetching states", "should_trigger": false},
+  {"query": "put together a slide deck for our investor pitch next Thursday", "should_trigger": false},
+  {"query": "I need a photorealistic 3d render of our hardware device slowly rotating for the store page", "should_trigger": false},
+  {"query": "set up analytics so we can track how many viewers watch our demo video all the way to the end", "should_trigger": false},
+  {"query": "transcribe the audio from our old demo video and give me the text", "should_trigger": false}
+]
